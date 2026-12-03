@@ -5,7 +5,7 @@
   "description": "Extract invoices and documents from text, Markdown or Mistral OCR into typed JSON. Six core MCP tools, chat, vision, transcription and 11 Claude Code skills.",
   "author": {
     "name": "Dayan Decamp",
-    "email": "akaswitsh@gmail.com",
+    "email": "dayan.decamp.pro@gmail.com",
     "url": "https://github.com/Swih"
   },
   "homepage": "https://github.com/Swih/mistral-mcp",

@@ -4,7 +4,7 @@
   "description": "Plugins by Swih — Mistral AI integrations for Claude Code",
   "owner": {
     "name": "Dayan Decamp",
-    "email": "akaswitsh@gmail.com"
+    "email": "dayan.decamp.pro@gmail.com"
   },
   "plugins": [
     {
@@ -14,7 +14,7 @@
       "version": "1.0.0",
       "author": {
         "name": "Dayan Decamp",
-        "email": "akaswitsh@gmail.com"
+        "email": "dayan.decamp.pro@gmail.com"
       },
       "homepage": "https://github.com/Swih/mistral-mcp",
       "repository": "https://github.com/Swih/mistral-mcp",
